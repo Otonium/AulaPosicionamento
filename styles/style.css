@@ -1,0 +1,51 @@
+img {              /*Não importa ordem no css, mas css alinhado    */
+    width: 200px;  /*com as tags do html melhor para se organizar  */
+}
+
+.fantasma {
+    width: 130px;
+}
+
+.div-flex {                  /*Todas as divs criadas serão como descritas abaixo*/
+    background-color: aqua;/*Sem precisar fazer um a um                       */
+    display: flex;
+    margin-bottom: 50px;
+}
+
+.espacado1 {
+    background-color: aqua;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.espacado2 {
+    background-color: aqua;
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 50px;
+}
+
+.centralizado {
+    justify-content: center;
+}
+
+.direita {
+    justify-content: flex-end;
+}
+
+.direita-amarelo {
+    justify-content: space-between;
+    align-items: center;
+}
+
+.amarelo {
+    background-color: yellow;
+}
+
+.amarelo-novo {
+    background-color: yellow;
+    display: flex;
+    justify-content: space-between;
+    width: 960px;
+}
